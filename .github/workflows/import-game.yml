@@ -1,3 +1,4 @@
+# import game from public CDN
 name: import-game
 on:
   push:
